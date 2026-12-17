@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010408-C66D-RandomGraphChromaticNumberAvoidsSlowlyGrowingWindows",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2616f59526d9d3fd878c3c34d08096103d1329ce2335b325819768afc4aab4fc",
+      "source": {
+        "revision": "e94a64693fa66bb4bbafd0f394d64069db9da5e3",
+        "path": "README.md",
+        "sha256": "c5e442f40968e2a90f68d9111c589c028001a08129ee70e9d98a5e5276262c8d",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems 1156, second question in the problem statement, on a slowly diverging radius and the strict one-half probability bound.",
+        "prior_credit": "Paul Erdős is credited with the dense random graph concentration question. The exact strict one-half formulation is documented in Erdős Problems. Annika Heckel and Oliver Riordan established lower bounds for interval widths along subsequences."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a deterministic real sequence $\\omega(n)\\to+\\infty$ and an integer $N$ such that, for every $n\\ge N$ and every centre $x\\in\\mathbb{R}$,\n$$\\mathbb{P}\\!\\left(\\left|\\chi(G_n)-x\\right|<\\omega(n)\\right)<\\tfrac12\\,?$$",
+          "title": "Can all windows of a diverging width capture less than half the chromatic number distribution?",
+          "value": "The target measures the mass in every small window at each sufficiently large graph order. It specifies the confidence threshold and the quantifiers over radii and centres."
+        },
+        "zh": {
+          "statement": "是否存在趋于正无穷的确定实数列 $\\omega(n)$ 和整数 $N$，使得对每个 $n\\ge N$ 和每个中心 $x\\in\\mathbb{R}$ 都有\n$$\\mathbb{P}\\!\\left(\\left|\\chi(G_n)-x\\right|<\\omega(n)\\right)<\\tfrac12\\,?$$",
+          "title": "是否存在一种趋于无穷的窗口宽度，使任一窗口覆盖的色数概率低于二分之一？",
+          "value": "该命题约束每个充分大的顶点数下任意小窗口的概率质量，明确概率门槛和半径、中心的量词。"
+        }
+      }
+    }
+  }
 }
